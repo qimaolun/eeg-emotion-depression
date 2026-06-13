@@ -1,0 +1,19 @@
+# Large data files
+results/X_interp_128ch.npy
+*.npy
+*.mat
+
+# Logs (keep results JSON, skip verbose logs)
+results/*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kaggle
+__notebook__.ipynb

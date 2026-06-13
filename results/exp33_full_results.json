@@ -1,0 +1,129 @@
+{
+  "hand_baseline": {
+    "mean": 0.7357777777777779,
+    "std": 0.014322562706064034
+  },
+  "TemporalAttn": {
+    "dl_mean": 0.65068,
+    "dl_std": 0.0023014584747744547,
+    "elapsed": 705.7684752941132
+  },
+  "EEGNetLite": {
+    "error": "CUDA out of memory. Tried to allocate 6.80 GiB. GPU 0 has a total capacity of 14.56 GiB of which 4.51 GiB is free. Including non-PyTorch memory, this process has 7.75 GiB memory in use. Process 1229 has 2.29 GiB memory in use. Of the allocated memory 7.47 GiB is allocated by PyTorch, and 150.88 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+  },
+  "EEGDINO_Adapter": {
+    "dl_mean": 0.5560488888888889,
+    "dl_std": 0.0034959842924188445,
+    "elapsed": 2567.3301310539246
+  },
+  "LaBraM_Adapter": {
+    "dl_mean": 0.556,
+    "dl_std": 0.0022001122305828767,
+    "elapsed": 1943.4614391326904
+  },
+  "MultiScaleCNN": {
+    "dl_mean": 0.6453644444444444,
+    "dl_std": 0.0032600719525498613,
+    "elapsed": 636.4226288795471
+  },
+  "ChannelAttn": {
+    "dl_mean": 0.6351466666666667,
+    "dl_std": 0.0032141846113826525,
+    "elapsed": 457.89642691612244
+  },
+  "FreqAttn": {
+    "dl_mean": 0.6206533333333334,
+    "dl_std": 0.0024101267832027573,
+    "elapsed": 426.1871705055237
+  },
+  "DualPath": {
+    "dl_mean": 0.6392444444444445,
+    "dl_std": 0.0016675257045421334,
+    "elapsed": 564.9338572025299
+  },
+  "ResNet1D": {
+    "dl_mean": 0.6576622222222223,
+    "dl_std": 0.004239902165188528,
+    "elapsed": 843.1330394744873
+  },
+  "ML_tuned": {
+    "mean": 0.8102222222222224,
+    "std": 0.013669827999315315,
+    "params": {
+      "k": 500,
+      "n_estimators": 1400,
+      "lr": 0.15966405617890814,
+      "max_depth": 8,
+      "num_leaves": 92,
+      "subsample": 0.7118488479989091,
+      "colsample_bytree": 0.5625753565263177,
+      "reg_alpha": 2.2464530093009433e-06,
+      "reg_lambda": 0.0003882554808871463,
+      "min_child_samples": 12
+    }
+  },
+  "TemporalAttn_dl50s": {
+    "mean": 0.6044444444444446,
+    "std": 0.0
+  },
+  "TemporalAttn_fusion": {
+    "mean": 0.7411111111111112,
+    "std": 0.004714045207910321
+  },
+  "EEGDINO_Adapter_dl50s": {
+    "mean": 0.6144444444444443,
+    "std": 0.0
+  },
+  "EEGDINO_Adapter_fusion": {
+    "mean": 0.725925925925926,
+    "std": 0.004475202212442426
+  },
+  "LaBraM_Adapter_dl50s": {
+    "mean": 0.6455555555555554,
+    "std": 0.0
+  },
+  "LaBraM_Adapter_fusion": {
+    "mean": 0.7011111111111111,
+    "std": 0.008164965809277223
+  },
+  "MultiScaleCNN_dl50s": {
+    "mean": 0.6366666666666667,
+    "std": 0.0
+  },
+  "MultiScaleCNN_fusion": {
+    "mean": 0.7303703703703704,
+    "std": 0.004996569467863688
+  },
+  "ChannelAttn_dl50s": {
+    "mean": 0.6266666666666666,
+    "std": 0.0
+  },
+  "ChannelAttn_fusion": {
+    "mean": 0.6944444444444445,
+    "std": 0.009428090415820642
+  },
+  "FreqAttn_dl50s": {
+    "mean": 0.6155555555555556,
+    "std": 0.0
+  },
+  "FreqAttn_fusion": {
+    "mean": 0.7396296296296296,
+    "std": 0.005237828008789222
+  },
+  "DualPath_dl50s": {
+    "mean": 0.6377777777777778,
+    "std": 0.0
+  },
+  "DualPath_fusion": {
+    "mean": 0.7188888888888888,
+    "std": 0.013084090172337585
+  },
+  "ResNet1D_dl50s": {
+    "mean": 0.6044444444444445,
+    "std": 0.0
+  },
+  "ResNet1D_fusion": {
+    "mean": 0.7151851851851853,
+    "std": 0.009951873216699518
+  }
+}

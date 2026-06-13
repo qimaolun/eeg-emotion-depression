@@ -1,0 +1,5 @@
+{
+  "InterpLaBraM_DualGPU": {
+    "error": "cannot access local variable 'model' where it is not associated with a value"
+  }
+}
